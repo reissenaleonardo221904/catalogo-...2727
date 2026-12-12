@@ -1,0 +1,2390 @@
+
+Conversa com o Gemini
+quero criar uma automação
+
+Posso te ajudar a montar uma automação do zero. Como "automação" pode significar desde um fluxo no celular até integrações entre apps ou rotinas agendadas comigo, me diga rapidamente o que você tem em mente para eu já te dar o caminho certo.
+
+O que deve disparar a automação?
+Etapa 3/3
+Ex.: todo dia às 8h, ao receber um e-mail, ou quando eu pedir
+
+
+Enviar
+não sei qual automação fazer para vender
+
+Se a ideia é criar uma automação fácil de vender para comércios locais, autônomos e prestadores de serviço, o melhor caminho é resolver um problema que dói no bolso todo dia: lead perdido por demora no atendimento ou orçamento lento.
+
+As 4 automações com maior demanda e facilidade de entrega rápida são:
+
+Triagem e Pré-Atendimento no WhatsApp (O campeão de vendas)
+
+O que faz: Responde o cliente na hora (mesmo de madrugada ou fim de semana), pergunta o básico (nome, qual serviço/produto procura, modelo ou urgência), envia o catálogo/tabela e já deixa o resumo mastigado para o dono fechar a venda.
+
+Para quem vender: Oficinas, assistências técnicas, clínicas, imobiliárias, lojas de bairro e delivery.
+
+Por que vende fácil: Todo comerciante sabe que cliente no WhatsApp que espera 15 minutos compra no concorrente.
+
+Gerador Automático de Orçamento em PDF + Follow-up
+
+O que faz: O prestador preenche um formulário simples no celular (peças, mão de obra, prazo) e a automação monta um PDF profissional com a logo dele, manda no WhatsApp do cliente e agenda um lembrete automático 2 dias depois caso o cliente não responda.
+
+Para quem vender: Técnicos de eletrodomésticos, mecânicos, eletricistas, marcenarias e pequenas reformas.
+
+Por que vende fácil: Passa muito mais credibilidade que mandar preço "jogado" no texto e recupera orçamentos esquecidos.
+
+Reativação de Clientes Inativos (Base Parada)
+
+O que faz: Pega uma lista de contatos antigos (planilha ou agenda), dispara mensagens personalizadas em lotes seguros (ex.: "Oi [Nome], faz 6 meses que fizemos a revisão/manutenção do seu [Item], tudo certo por aí?") e avisa o vendedor só quando alguém responde com interesse.
+
+Para quem vender: Estéticas, barbearias, oficinas, pet shops e assistência técnica.
+
+Por que vende fácil: Gera caixa rápido para o cliente usando os contatos que ele já tem, sem gastar com anúncio.
+
+Coletor de Avaliações no Google + Pós-Venda
+
+O que faz: Assim que um serviço é concluído, envia uma mensagem automática perguntando se deu tudo certo. Se o cliente der nota boa, manda o link direto para avaliar no Google Meu Negócio; se reclamar, redireciona para o gerente resolver antes de virar avaliação negativa pública.
+
+Para quem vender: Restaurantes, lojas físicas, consultórios e prestadores de serviço local.
+
+Por que vende fácil: Ajuda o comércio a aparecer no topo das buscas locais do Google de graça.
+
+Como escolher por onde começar
+Critério	Melhor opção
+Mais rápido de vender na rua / WhatsApp	Triagem de WhatsApp ou Coletor de Avaliações Google
+Maior ticket (dá para cobrar setup + mensalidade)	Atendimento WhatsApp + Orçamento em PDF
+Custo zero para você montar e hospedar	Gerador de Orçamento Web/PDF (HTML + JS + WhatsApp API link) ou Google Sheets + Apps Script
+Se você já tem um perfil de cliente em mente (ex.: oficinas, lojas de bairro ou corretores) ou quer decidir entre montar algo 100% gratuito sem mensalidade de ferramenta (usando código/Apps Script/GitHub) versus plataformas prontas (como n8n, Make ou Typebot), me diz qual caminho prefere que eu já estruturo o fluxo completo e o modelo de cobrança.
+
+deixando claro que não tenho dinheiro para API
+
+Você interrompeu a resposta
+deixando claro que não tenho dinheiro para API
+
+Sem gastar um centavo com API, o segredo é fugir de integrações pagas (como API oficial do WhatsApp ou plataformas no-code caras) e vender automação de fluxo local e web, onde o próprio navegador, o celular do cliente ou o ecossistema gratuito do Google fazem o trabalho pesado.
+
+Os 3 melhores modelos de automação com custo R$ 0,00 (nem para você, nem para o cliente) e margem de 100% de lucro são:
+
+1. Gerador de Orçamento Relâmpago + Envio Direto no WhatsApp (Web App)
+Em vez de pagar servidor ou API de disparo, você cria uma página web leve (hospedada de graça no GitHub Pages) que funciona como um sistema no celular ou PC do comerciante.
+
+Como funciona na prática: O prestador (mecânico, técnico, loja, serralheiro) digita o nome do cliente, escolhe os itens ou peças numa lista pronta com preços já salvos, e clica em um botão.
+
+A automação: O sistema calcula o total automaticamente, gera um PDF profissional com a logo da loja para baixar na hora e já abre o WhatsApp (wa.me/55...) com o texto do orçamento formatado e pronto para dar "Enviar".
+
+Por que não usa API: Usa apenas HTML, CSS, JavaScript (localStorage para salvar os dados no aparelho) e links nativos do WhatsApp.
+
+Quanto cobrar: R$ 150 a R$ 350 pagamento único (personalizando com a logo, cores e tabela de preços do cliente) — você monta a base uma vez e só replica mudando a identidade visual.
+
+2. Google Sheets + Apps Script (Automação Invisível de Planilha)
+O Google oferece gratuitamente um motor de programação dentro do Google Planilhas chamado Apps Script, que roda na nuvem do próprio Google sem limite pago para pequenos negócios.
+
+Como funciona na prática: Você monta uma planilha de controle (estoque, agendamentos, contas a receber ou ordem de serviço) e coloca um código gratuito rodando por trás.
+
+Exemplos do que automatizar de graça:
+
+Alerta de cobrança/retorno: Todo dia às 8h, o script varre a planilha, vê quem vence hoje ou quem fez serviço há 6 meses, e manda um e-mail automático para o dono com a lista de quem chamar e o link já pronto para clicar e abrir a conversa no WhatsApp.
+
+Recibo/OS por E-mail: Assim que o atendente marca a coluna "Concluído", o Google gera um PDF do recibo/garantia e envia direto no e-mail do cliente.
+
+Quanto cobrar: R$ 200 a R$ 400 pelo setup da planilha inteligente.
+
+3. Funil de Triagem e Catálogo Automático (Link na Bio + WhatsApp Business)
+Muitos comerciantes perdem horas respondendo "qual o endereço?", "quanto custa?" e "quais horários têm?". Você resolve isso combinando o WhatsApp Business gratuito com uma página de pré-atendimento.
+
+Como funciona na prática: O cliente clica no link da bio ou status, cai numa tela rápida com botões (ex.: 1. Fazer Orçamento, 2. Ver Catálogo, 3. Falar com Atendente). Ao escolher e preencher 2 campos, o sistema redireciona para o WhatsApp da loja já com a mensagem estruturada (ex.: "Olá, quero orçamento para [Modelo], problema: [Defeito]").
+
+Por que vende fácil: O comerciante já recebe o cliente filtrado, sem precisar ficar puxando assunto.
+
+Quanto cobrar: R$ 100 a R$ 250 por loja.
+
+Comparativo para você escolher o primeiro produto
+Modelo	Onde roda	Custo de manutenção	Facilidade de venda
+Web App de Orçamento / Catálogo	Navegador (Celular/PC) + GitHub Pages	R$ 0	Altíssima (visual, dá para mostrar funcionando na hora)
+Planilha Inteligente (Apps Script)	Conta Google gratuita do cliente	R$ 0	Alta para quem já sofre com papel ou Excel bagunçado
+Triagem Link + WhatsApp Business	Navegador + App WhatsApp Business	R$ 0	Muito rápida para comércio de bairro e autônomos
+O caminho mais rápido para fechar a primeira venda ainda esta semana é montar um modelo funcional (demo) no seu próprio celular — por exemplo, um gerador de orçamento ou catálogo com triagem para oficina/assistência técnica — e mostrar funcionando ao vivo para comerciantes locais ou em grupos de WhatsApp da região.
+
+Qual desses três formatos você acha mais fácil de oferecer primeiro para os contatos ou comércios perto de você?
+
+3. Funil de Triagem e Catálogo Automático
+
+O Funil de Triagem e Catálogo Automático é a escolha mais rápida para vender porque qualquer dono de loja, assistência, barbearia ou delivery entende o benefício em 10 segundos: ele para de perder tempo com curioso no WhatsApp e só recebe cliente que já escolheu o que quer.
+
+Como o objetivo é custo R$ 0,00 e entrega rápida para você revender várias vezes, a estrutura funciona como uma linha de produção: você cria um código-base único (um arquivo index.html limpo e rápido) e, para cada cliente que fechar, você só troca a logo, as cores, os produtos/serviços e o número do WhatsApp dele.
+
+Como funciona a arquitetura (100% gratuita)
+A Vitrine / Triagem (HTML + CSS + JS no GitHub Pages):
+
+Uma página leve que abre instantaneamente no 4G do celular, sem precisar baixar aplicativo.
+
+Logo no topo: Foto/Logo da loja, selo de "Aberto agora / Horário", endereço com botão direto para o Google Maps e horário de funcionamento.
+
+Aba 1 — Catálogo / Tabela Rápida: Produtos ou serviços com foto, preço (ou "A partir de R$ X") e um botão "Adicionar ao Pedido / Orçamento". O cliente vai clicando e o sistema soma o carrinho automaticamente na tela.
+
+Aba 2 — Triagem Inteligente (Para serviços e orçamentos): Se o comércio não tem preço fixo (ex.: oficina, assistência técnica, estética, reforma), o cliente escolhe o tipo de serviço em botões grandes, digita o modelo/detalhe em 1 campo e escolhe se quer atendimento para hoje ou agendado.
+
+A Ponte Automática para o WhatsApp (Sem API):
+
+Quando o cliente clica em "Finalizar no WhatsApp", o JavaScript pega todos os itens escolhidos (ou as respostas da triagem), calcula o total, adiciona a forma de pagamento escolhida (Pix, Cartão, Dinheiro) e abre o [https://wa.me/5511999999999?text=](https://wa.me/5511999999999?text=)... com a mensagem toda formatada em negrito e quebras de linha.
+
+O comerciante recebe algo assim:
+
+NOVO PEDIDO VIA CATÁLOGO
+Cliente: João Silva
+Itens: 1x Troca de Tela + 1x Película 3D
+Total estimado: R$ 280,00
+Pagamento: Pix
+
+O Fechamento no WhatsApp Business (Configuração que você entrega como bônus):
+
+Você configura no celular do cliente as Respostas Rápidas (/pix, /endereco, /prazo) e as Etiquetas (Novo Pedido, Aguardando Pagamento, Concluído) para ele atender em 2 cliques.
+
+Nichos mais fáceis de vender na sua região
+Assistência técnica de celulares e eletrodomésticos: Triagem por aparelho + defeito + modelo (evita aquele "quanto custa arrumar um celular?" sem dizer qual é).
+
+Lojas de bairro (roupas, calçados, cosméticos, presentes): Catálogo com fotos e botão de reserva no WhatsApp (acaba com o "tem tamanho M?" / "quanto tá essa blusa?").
+
+Delivery, hamburgueria, marmitaria e açaí: Cardápio digital sem taxa de iFood — o cliente monta o lanche, escolhe o bairro da entrega e o pedido cai pronto no WhatsApp.
+
+Barbearia, manicure e estética: Seleção de serviço + dia/turno preferido antes de chamar no chat.
+
+Como cobrar e escalar sem virar escravo de suporte
+Modelo de venda: Cobrança única de R$ 150 a R$ 250 pela criação + publicação + configuração do WhatsApp Business (incluso cadastro de até 15 ou 20 itens iniciais).
+
+Recorrência opcional (sem obrigar): Você ensina o cliente a editar ou cobra R$ 30 a R$ 50/mês apenas se ele quiser que você fique atualizando fotos, preços e promoções toda semana.
+
+Por que você entrega em 30 minutos: Você constrói um arquivo index.html com um bloco de configuração bem organizado no topo do JavaScript (onde ficam nomeLoja, whatsapp, corPrincipal, listaProdutos). Vendeu para uma loja nova? Duplica a pasta, altera essas 20 linhas, sobe no GitHub Pages e manda o link pronto.
+
+Próximo passo prático para ter sua versão de demonstração
+Para você sair na frente e já ter um link para mostrar no celular para os primeiros clientes, podemos montar agora o código completo (arquivo único index.html) desse sistema, já com:
+
+Visual moderno mobile-first (com opção de tema escuro ou claro);
+
+Alternância entre Modo Catálogo (Carrinho) e Modo Triagem (Orçamento rápido);
+
+Painel de configuração fácil no início do código para você clonar para qualquer cliente em minutos.
+
+Você prefere que eu gere esse código-base focado primeiro em Loja / Delivery (Carrinho de produtos), Prestador de Serviço / Assistência (Triagem de orçamento), ou Híbrido (com os dois modos na mesma tela)?
+
+vamos montar esse catalogo de amostra, mas qual produto ?
+
+Para montar um catálogo de amostra (demo) que serve para mostrar na rua, nos grupos de WhatsApp ou no seu portfólio e fechar venda rápido, o segredo é escolher um nicho onde todo comerciante entende o problema na hora e onde há muita loja na sua região.
+
+As 3 melhores opções para usar como modelo de demonstração são:
+
+Hamburgueria / Marmitaria / Lanchonete (O mais visual e apetitoso)
+
+Por que funciona na demo: Quando você mostra no celular a foto de um lanche, o cliente escolhendo os adicionais e o pedido caindo mastigado no WhatsApp sem taxa de iFood, qualquer dono de lanchonete, pizzaria ou açaí quer na hora.
+
+Itens de exemplo: Combo X-Bacon, Marmita Executiva, Açaí 500ml, Refrigerante Lata + escolha de bairro/entrega.
+
+Assistência Técnica / Oficina (Celulares, Eletrodomésticos ou Motos)
+
+Por que funciona na demo: Mostra o Modo Híbrido funcionando na perfeição — serviços com preço fixo (ex.: Troca de Película 3D, Limpeza / Revisão Básica) misturados com a Triagem de Orçamento (ex.: Qual o aparelho/modelo? + Qual o defeito? + Urgência).
+
+Por que vende fácil: Serve para qualquer prestador de serviço ou oficina que sofre com gente perguntando "quanto fica pra arrumar?" sem dar detalhes.
+
+Loja de Variedades / Eletrônicos / Acessórios (Estilo "Garimpo" ou Loja de Bairro)
+
+Por que funciona na demo: Mostra produtos do dia a dia (ex.: Fone Bluetooth, Carregador Turbo, Smartwatch, Garrafa Térmica) com foto, preço promocional, cálculo de carrinho e escolha entre Retirar na loja ou Entrega.
+
+Bônus estratégico: Você mesmo pode usar essa mesma base para vender seus próprios produtos ou itens de revenda no WhatsApp enquanto mostra para os comerciantes como o sistema funciona na prática.
+
+Qual escolher agora?
+Se você quer versatilidade máxima para mostrar tanto para lojas de produto quanto para prestadores de serviço, o melhor é montar uma demo Híbrida de Eletrônicos & Assistência (ou Loja de Variedades + Encomendas), porque com um único link no seu celular você consegue demonstrar o carrinho de produtos e a triagem de orçamento ao mesmo tempo.
+
+Qual desses 3 nichos você quer que eu use para gerar o código completo da sua amostra agora?
+
+Hamburgueria / Delivery
+
+Assistência Técnica & Eletrônicos (Híbrido: Produtos + Orçamento)
+
+Loja de Roupas / Variedades
+
+uma pessoa autonoma que faz trança, trancista no caso sabe
+
+Nicho excelente — trancista (box braids, nagô, gypsies, knotless, manutenção) sofre muito no WhatsApp respondendo o dia inteiro "quanto tá a box braids?", "o material tá incluso?" e "tem horário pra sexta?" enquanto está no meio de um atendimento que dura horas.
+
+Vou montar o código completo de um Catálogo & Triagem de Agendamento para Trancista em arquivo único (index.html), 100% responsivo para celular, sem depender de nenhuma API paga e com um bloco de configuração bem claro no topo do <script> para você duplicar e personalizar para qualquer cliente em minutos.
+
+O que essa amostra faz na prática:
+Vitrine & Catálogo de Modelos: Mostra os estilos de trança com foto, tempo médio de duração, valor base e opção de adicionar ao atendimento.
+
+Triagem Inteligente de Orçamento/Agendamento: A cliente escolhe o comprimento (ombro, meio das costas, cintura), se vai levar o jumbo/material ou quer incluso, o dia/turno preferido e pode enviar referência.
+
+Resumo Automático + Ponte WhatsApp: Soma o valor estimado na hora (ajustando conforme comprimento e material) e abre o WhatsApp da trancista com a ficha da cliente pronta para confirmar o sinal.
+
+Salve o código abaixo como index.html e suba no GitHub Pages (ou abra direto no navegador do celular para testar):
+
+HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Tranças | Catálogo & Agendamento</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #18181f;
+      --card-hover: #20202a;
+      --primary: #d4af37; /* Dourado elegante */
+      --primary-text: #0f0f12;
+      --accent: #25d366; /* Verde WhatsApp */
+      --text: #f4f4f6;
+      --muted: #a1a1aa;
+      --border: #2a2a35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      padding-bottom: 100px;
+      line-height: 1.4;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Cabeçalho do Studio */
+    header {
+      background: linear-gradient(145deg, #1b1b24, #121217);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    header p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .badge {
+      background: #23232e;
+      border: 1px solid var(--border);
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 99px;
+      color: var(--text);
+    }
+
+    /* Abas */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--card);
+      padding: 6px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: var(--primary-text);
+    }
+
+    /* Cards de Tranças */
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .grid-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      transition: 0.2s;
+    }
+
+    .card.selected {
+      border-color: var(--primary);
+      background: #1f1d18;
+    }
+
+    .card img {
+      width: 92px;
+      height: 108px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #252530;
+    }
+
+    .card-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: 3px 0 6px;
+    }
+
+    .card-desc {
+      font-size: 0.82rem;
+      color: #cfcfd6;
+      margin-bottom: 8px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.98rem;
+    }
+
+    .btn-select {
+      background: #272733;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card.selected .btn-select {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+
+    /* Formulário de Triagem */
+    .form-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #e4e4e7;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--primary);
+    }
+
+    .option-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .pill {
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 6px;
+      border-radius: 9px;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #232016;
+    }
+
+    /* Barra Fixa Inferior */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #15151c;
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      z-index: 50;
+    }
+
+    .bottom-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .total-box span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .total-box strong {
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    .btn-whats {
+      background: var(--accent);
+      color: #072411;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Cabeçalho -->
+  <header>
+    <img id="studioAvatar" class="avatar" src="" alt="Foto Studio" />
+    <h1 id="studioNome"></h1>
+    <p id="studioBio"></p>
+    <div class="badges" id="studioBadges"></div>
+  </header>
+
+  <!-- Navegação -->
+  <div class="tabs">
+    <button class="tab-btn active" id="tabCatalogo" onclick="mudarAba('catalogo')">1. Escolher Modelo</button>
+    <button class="tab-btn" id="tabTriagem" onclick="mudarAba('triagem')">2. Detalhes & Horário</button>
+  </div>
+
+  <!-- ABA 1: CATÁLOGO -->
+  <div id="viewCatalogo">
+    <div class="section-title">
+      <span>Modelos & Valores Base</span>
+      <span style="font-size:0.78rem; color:var(--muted)">Toque para selecionar</span>
+    </div>
+    <div class="grid-cards" id="listaModelos"></div>
+  </div>
+
+  <!-- ABA 2: TRIAGEM -->
+  <div id="viewTriagem" class="hidden">
+    <div class="section-title">
+      <span>Personalize seu Atendimento</span>
+    </div>
+
+    <div class="form-box">
+      <div class="field">
+        <label>Seu Nome *</label>
+        <input type="text" id="clienteNome" placeholder="Ex.: Camila Souza" />
+      </div>
+
+      <div class="field">
+        <label>Comprimento desejado</label>
+        <div class="option-pills" id="grupoComprimento">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'comprimento')">Ombro (+R$ 0)</div>
+          <div class="pill" data-extra="30" onclick="selecionarPill(this, 'comprimento')">Meio Costas (+R$ 30)</div>
+          <div class="pill" data-extra="60" onclick="selecionarPill(this, 'comprimento')">Cintura (+R$ 60)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Material (Jumbo / Orgânico)</label>
+        <div class="option-pills" style="grid-template-columns: 1fr 1fr;" id="grupoMaterial">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'material')">Vou levar o material</div>
+          <div class="pill" data-extra="45" onclick="selecionarPill(this, 'material')">Quero incluso (+R$ 45)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Preferência de Dia / Turno</label>
+        <select id="clienteHorario">
+          <option value="Sexta-feira - Manhã (08h)">Sexta-feira — Manhã (08h)</option>
+          <option value="Sexta-feira - Tarde (13h30)">Sexta-feira — Tarde (13h30)</option>
+          <option value="Sábado - Manhã (08h)">Sábado — Manhã (08h)</option>
+          <option value="Sábado - Tarde (13h30)">Sábado — Tarde (13h30)</option>
+          <option value="Outro dia da semana (combinar)">Outro dia da semana (combinar)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Cor ou observação (opcional)</label>
+        <textarea id="clienteObs" rows="2" placeholder="Ex.: Cor castanho escuro #2, tenho cabelo curto..."></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Barra Inferior Fixa -->
+<div class="bottom-bar">
+  <div class="bottom-inner">
+    <div class="total-box">
+      <span id="resumoModelo">Nenhum modelo selecionado</span>
+      <strong id="valorTotal">R$ 0,00</strong>
+    </div>
+    <button class="btn-whats" onclick="acaoBotaoPrincipal()">
+      <span id="textoBotaoPrincipal">Continuar →</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // =====================================================================
+  // ÁREA DE CONFIGURAÇÃO RÁPIDA (EDITE AQUI PARA CADA CLIENTE EM 2 MINUTOS)
+  // =====================================================================
+  const CONFIG = {
+    whatsapp: "5511999999999", // DDD + Número (somente números)
+    nomeStudio: "Studio Raízes & Tranças",
+    bio: "Especialista em Box Braids, Nagô e Knotless • Atendimento com hora marcada",
+    avatar: "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=300&q=80",
+    badges: ["📍 Vila Romanópolis", "💳 Pix / Cartão", "⏰ Seg a Sáb"],
+    modelos: [
+      {
+        id: 1,
+        nome: "Box Braids Tradicional",
+        tempo: "Duração média: 4h a 5h",
+        desc: "Tranças soltas clássicas com acabamento fino e leve.",
+        precoBase: 160,
+        foto: "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=300&q=80"
+      },
+      {
+        id: 2,
+        nome: "Knotless Braids (Sem Nó)",
+        tempo: "Duração média: 5h a 6h",
+        desc: "Raiz natural sem tensão, super confortável desde o 1º dia.",
+        precoBase: 210,
+        foto: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=300&q=80"
+      },
+      {
+        id: 3,
+        nome: "Trança Nagô Desenhada",
+        tempo: "Duração média: 1h30 a 2h30",
+        desc: "Trança rasteira estilizada (topo ou cabeça inteira).",
+        precoBase: 90,
+        foto: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=300&q=80"
+      },
+      {
+        id: 4,
+        nome: "Gypsy / Boho Braids",
+        tempo: "Duração média: 5h",
+        desc: "Tranças com cachos soltos para um visual volumoso.",
+        precoBase: 230,
+        foto: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=300&q=80"
+      },
+      {
+        id: 5,
+        nome: "Manutenção de Raiz",
+        tempo: "Duração média: 2h",
+        desc: "Retoque das fileiras da frente e limpeza de frizz.",
+        precoBase: 85,
+        foto: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=300&q=80"
+      }
+    ]
+  };
+  // =====================================================================
+
+  let estado = {
+    abaAtual: "catalogo",
+    modeloSelecionado: CONFIG.modelos[0],
+    comprimentoLabel: "Ombro",
+    extraComprimento: 0,
+    materialLabel: "Vou levar o material",
+    extraMaterial: 0
+  };
+
+  function inicializar() {
+    document.getElementById("studioNome").innerText = CONFIG.nomeStudio;
+    document.getElementById("studioBio").innerText = CONFIG.bio;
+    document.getElementById("studioAvatar").src = CONFIG.avatar;
+
+    const badgesEl = document.getElementById("studioBadges");
+    CONFIG.badges.forEach(b => {
+      badgesEl.innerHTML += `<span class="badge">${b}</span>`;
+    });
+
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function renderizarModelos() {
+    const lista = document.getElementById("listaModelos");
+    lista.innerHTML = "";
+
+    CONFIG.modelos.forEach(m => {
+      const ativo = estado.modeloSelecionado && estado.modeloSelecionado.id === m.id;
+      lista.innerHTML += `
+        <div class="card ${ativo ? 'selected' : ''}" onclick="escolherModelo(${m.id})">
+          <img src="${m.foto}" alt="${m.nome}" />
+          <div class="card-info">
+            <div>
+              <h3>${m.nome}</h3>
+              <div class="card-meta">⏱ ${m.tempo}</div>
+              <div class="card-desc">${m.desc}</div>
+            </div>
+            <div class="card-footer">
+              <span class="price">A partir de R$ ${m.precoBase}</span>
+              <button class="btn-select">${ativo ? '✓ Escolhido' : 'Selecionar'}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  function escolherModelo(id) {
+    estado.modeloSelecionado = CONFIG.modelos.find(m => m.id === id);
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function selecionarPill(elemento, tipo) {
+    const grupo = elemento.parentElement;
+    grupo.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+    elemento.classList.add("active");
+
+    const extra = Number(elemento.getAttribute("data-extra"));
+    const textoLimpo = elemento.innerText.split("(")[0].trim();
+
+    if (tipo === "comprimento") {
+      estado.extraComprimento = extra;
+      estado.comprimentoLabel = textoLimpo;
+    } else if (tipo === "material") {
+      estado.extraMaterial = extra;
+      estado.materialLabel = textoLimpo;
+    }
+    atualizarResumo();
+  }
+
+  function calcularTotal() {
+    if (!estado.modeloSelecionado) return 0;
+    return estado.modeloSelecionado.precoBase + estado.extraComprimento + estado.extraMaterial;
+  }
+
+  function atualizarResumo() {
+    const total = calcularTotal();
+    document.getElementById("resumoModelo").innerText = estado.modeloSelecionado
+      ? `${estado.modeloSelecionado.nome} • ${estado.comprimentoLabel}`
+      : "Escolha um modelo";
+    document.getElementById("valorTotal").innerText = `Estimativa: R$ ${total.toFixed(2).replace(".", ",")}`;
+  }
+
+  function mudarAba(aba) {
+    estado.abaAtual = aba;
+    document.getElementById("viewCatalogo").classList.toggle("hidden", aba !== "catalogo");
+    document.getElementById("viewTriagem").classList.toggle("hidden", aba !== "triagem");
+
+    document.getElementById("tabCatalogo").classList.toggle("active", aba === "catalogo");
+    document.getElementById("tabTriagem").classList.toggle("active", aba === "triagem");
+
+    document.getElementById("textoBotaoPrincipal").innerText =
+      aba === "catalogo" ? "Continuar →" : "Enviar no WhatsApp";
+  }
+
+  function acaoBotaoPrincipal() {
+    if (estado.abaAtual === "catalogo") {
+      mudarAba("triagem");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    const nome = document.getElementById("clienteNome").value.trim();
+    if (!nome) {
+      alert("Por favor, digite seu nome para continuar.");
+      document.getElementById("clienteNome").focus();
+      return;
+    }
+
+    const horario = document.getElementById("clienteHorario").value;
+    const obs = document.getElementById("clienteObs").value.trim() || "Nenhuma";
+    const total = calcularTotal().toFixed(2).replace(".", ",");
+
+    const mensagem =
+`✨ *NOVO PRÉ-AGENDAMENTO* ✨
+
+👤 *Cliente:* ${nome}
+💇🏾‍♀️ *Modelo:* ${estado.modeloSelecionado.nome}
+📏 *Comprimento:* ${estado.comprimentoLabel}
+🧶 *Material:* ${estado.materialLabel}
+📅 *Preferência:* ${horario}
+📝 *Obs/Cor:* ${obs}
+
+💰 *Valor estimado:* R$ ${total}
+_(Aguardando confirmação de horário e chave Pix do sinal)_`;
+
+    const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, "_blank");
+  }
+
+  inicializar();
+</script>
+</body>
+</html>
+Como usar essa amostra para fechar vendas:
+Teste com o seu próprio número: Coloque seu WhatsApp na linha whatsapp: "5511..." para demonstrar ao vivo — quando a trancista vir a mensagem chegando formatada no seu celular, ela já entende o valor na hora.
+
+Argumento direto para trancistas: "Hoje você perde quanto tempo respondendo preço e tamanho no WhatsApp enquanto tá trançando? Eu monto esse link personalizado com suas fotos e valores por R$ 150 taxa única, sem mensalidade, pra cliente já chegar com tudo escolhido."
+
+Expansão fácil: Esse mesmo arquivo serve para manicure, designer de sobrancelhas, barbearia e estética — basta trocar os nomes dos modelos e as opções da aba 2.
+
+Quer ajustar algum detalhe visual, adicionar opção de escolher a cor da trança em botões visuais, ou montar uma mensagem pronta de abordagem para você mandar para as trancistas da região?
+
+Os principais tipos de tranças afro incluem box braids, nagô (ou trança raiz), knotless braids, twist, fulani braids, goddess/gypsy braids e crochet braids
+
+Tranças longas, repuxadas ou com pontas cacheadas mudam o visual e o tempo de cadeira — e no seu catálogo de amostra elas merecem aparecer com clareza para a cliente já escolher o estilo certo antes de chamar no WhatsApp.
+
+Abaixo estão os principais tipos de tranças afro organizados por estilo de execução e acabamento, com o que diferencia cada um na prática de atendimento:
+
+1. Tranças Soltas com Divisão em Mechas
+Box Braids: Tranças soltas feitas em divisões quadradas ou retangulares com jumbo/fibra sintética. É o clássico mais pedido e serve de base para vários comprimentos e espessuras.
+
+Knotless Braids: Técnica sem nó inicial na raiz, onde a fibra é alimentada aos poucos. Reduz a tração no couro cabeludo, dá caimento mais natural e costuma pedir um pouco mais de tempo de execução.
+
+2. Tranças Rasteiras, Desenhadas e Mistas
+Nagô (ou trança raiz): Tranças rentes ao couro cabeludo, em linha reta, desenhada ou em formatos variados. Funciona tanto sozinha quanto combinada com tranças soltas atrás ou pontas cacheadas.
+
+Fulani Braids: Combina tranças rasteiras na frente (muitas vezes com tranças soltas caindo ao redor do rosto) e tranças longas atrás, frequentemente finalizadas com anéis, miçangas ou detalhes geométricos.
+
+3. Torcidas, Cacheadas e Encaixes Rápidos
+Twist: Feitas com duas mechas torcidas entre si em vez de três trançadas, deixando um visual mais leve, texturizado e com aparência orgânica.
+
+Goddess / Gypsy Braids: Tranças que misturam mechas trançadas com fios soltos ou cacheados/ondulados ao longo do comprimento ou nas pontas, criando movimento e volume.
+
+Crochet Braids: Fios, cachos ou tranças já prontos são fixados em tranças base (nagô) usando agulha de crochê, acelerando bastante o tempo de instalação.
+
+Como usar essa lista no seu catálogo (index.html)
+Em vez de deixar só 5 opções genéricas na amostra, você pode colocar os 7 estilos no array CONFIG.modelos e adicionar uma triagem rápida de acabamento na segunda aba (ex.: Pontas lisas/seladas, Pontas cacheadas, Com detalhes/anéis e Faixa de preço base), porque cada estilo muda tempo na cadeira, quantidade de pacotes de jumbo e valor final.
+
+Quer que eu atualize o código do index.html incluindo esses 7 estilos e o campo de acabamento/detalhes na triagem?
+
+masculinas e femininas
+
+Perfeito! Separar entre Masculinas e Femininas deixa o catálogo muito mais profissional e aumenta as vendas da trancista — porque homem hoje faz muita trança (nagô reta, desenhada, box braids no topo, twist curto) e muita cliente deixa de chamar achando que o estúdio só atende mulher.
+
+Atualizei o código completo (index.html) incluindo:
+
+Filtro rápido na vitrine: Botões para alternar entre Todos, Femininas e Masculinas (além da opção Unissex).
+
+Os 7 principais estilos bem distribuídos entre modelos femininos, masculinos e unissex (Nagô Reta/Desenhada Masculina, Box Braids Topo/Curta, Box Braids Tradicional, Knotless Braids, Twist, Fulani Braids, Goddess/Gypsy Braids e Crochet Braids).
+
+Acabamento e Detalhes na Triagem: Campo para escolher acabamento (pontas lisas, cachos, anéis/miçangas ou desenho simples/complexo), comprimento e material.
+
+É só substituir o código anterior por este:
+
+HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Tranças | Catálogo & Agendamento</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #18181f;
+      --primary: #d4af37;
+      --primary-text: #0f0f12;
+      --accent: #25d366;
+      --text: #f4f4f6;
+      --muted: #a1a1aa;
+      --border: #2a2a35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      padding-bottom: 105px;
+      line-height: 1.4;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Cabeçalho */
+    header {
+      background: linear-gradient(145deg, #1b1b24, #121217);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    header p {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .badge {
+      background: #23232e;
+      border: 1px solid var(--border);
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 99px;
+      color: var(--text);
+    }
+
+    /* Abas Principais */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--card);
+      padding: 6px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: var(--primary-text);
+    }
+
+    /* Filtro Masculino / Feminino */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      overflow-x: auto;
+    }
+
+    .filter-btn {
+      flex: 1;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+
+    .filter-btn.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #221f15;
+    }
+
+    /* Cards de Tranças */
+    .grid-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+
+    .card.selected {
+      border-color: var(--primary);
+      background: #1f1d18;
+    }
+
+    .card img {
+      width: 90px;
+      height: 112px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #252530;
+    }
+
+    .card-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .card-info h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .tag-genero {
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #262632;
+      color: #d4d4d8;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .card-meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin: 3px 0 5px;
+    }
+
+    .card-desc {
+      font-size: 0.8rem;
+      color: #cfcfd6;
+      margin-bottom: 8px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.92rem;
+    }
+
+    .btn-select {
+      background: #272733;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card.selected .btn-select {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+
+    /* Formulário de Triagem */
+    .form-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #e4e4e7;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--primary);
+    }
+
+    .option-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .pill {
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 8px;
+      border-radius: 9px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #232016;
+    }
+
+    /* Barra Fixa Inferior */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #15151c;
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      z-index: 50;
+    }
+
+    .bottom-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .total-box span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .total-box strong {
+      font-size: 1.08rem;
+      color: var(--primary);
+    }
+
+    .btn-whats {
+      background: var(--accent);
+      color: #072411;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Cabeçalho -->
+  <header>
+    <img id="studioAvatar" class="avatar" src="" alt="Foto Studio" />
+    <h1 id="studioNome"></h1>
+    <p id="studioBio"></p>
+    <div class="badges" id="studioBadges"></div>
+  </header>
+
+  <!-- Navegação -->
+  <div class="tabs">
+    <button class="tab-btn active" id="tabCatalogo" onclick="mudarAba('catalogo')">1. Escolher Trança</button>
+    <button class="tab-btn" id="tabTriagem" onclick="mudarAba('triagem')">2. Detalhes & Horário</button>
+  </div>
+
+  <!-- ABA 1: CATÁLOGO -->
+  <div id="viewCatalogo">
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filtrarGenero('todos', this)">Todos (9)</button>
+      <button class="filter-btn" onclick="filtrarGenero('Feminino', this)">Femininas</button>
+      <button class="filter-btn" onclick="filtrarGenero('Masculino', this)">Masculinas</button>
+    </div>
+
+    <div class="grid-cards" id="listaModelos"></div>
+  </div>
+
+  <!-- ABA 2: TRIAGEM -->
+  <div id="viewTriagem" class="hidden">
+    <div class="form-box">
+      <div class="field">
+        <label>Seu Nome *</label>
+        <input type="text" id="clienteNome" placeholder="Ex.: Lucas / Camila" />
+      </div>
+
+      <div class="field">
+        <label>Comprimento / Área</label>
+        <div class="option-pills" id="grupoComprimento">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'comprimento')">Curto / Topo / Ombro (+R$ 0)</div>
+          <div class="pill" data-extra="30" onclick="selecionarPill(this, 'comprimento')">Meio das Costas (+R$ 30)</div>
+          <div class="pill" data-extra="60" onclick="selecionarPill(this, 'comprimento')">Cintura (+R$ 60)</div>
+          <div class="pill" data-extra="90" onclick="selecionarPill(this, 'comprimento')">Quadril / Longo (+R$ 90)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Acabamento / Detalhes</label>
+        <div class="option-pills" id="grupoAcabamento">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Padrão / Pontas Lisas (+R$ 0)</div>
+          <div class="pill" data-extra="25" onclick="selecionarPill(this, 'acabamento')">Pontas Cacheadas (+R$ 25)</div>
+          <div class="pill" data-extra="20" onclick="selecionarPill(this, 'acabamento')">Desenho / Anéis (+R$ 20)</div>
+          <div class="pill" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Cabelo Natural (S/ Jumbo)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Material (Jumbo / Orgânico)</label>
+        <div class="option-pills" id="grupoMaterial">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'material')">Vou levar / Não precisa</div>
+          <div class="pill" data-extra="45" onclick="selecionarPill(this, 'material')">Quero incluso (+R$ 45)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Preferência de Dia / Turno</label>
+        <select id="clienteHorario">
+          <option value="Quinta ou Sexta - Manhã (08h)">Quinta ou Sexta — Manhã (08h)</option>
+          <option value="Quinta ou Sexta - Tarde (13h30)">Quinta ou Sexta — Tarde (13h30)</option>
+          <option value="Sábado - Manhã (08h)">Sábado — Manhã (08h)</option>
+          <option value="Sábado - Tarde (13h30)">Sábado — Tarde (13h30)</option>
+          <option value="Outro dia da semana (combinar)">Outro dia da semana (combinar)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Cor ou observação (opcional)</label>
+        <textarea id="clienteObs" rows="2" placeholder="Ex.: Cor preta #1, castanho, ou referência que vou mandar no chat..."></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Barra Inferior Fixa -->
+<div class="bottom-bar">
+  <div class="bottom-inner">
+    <div class="total-box">
+      <span id="resumoModelo">Nenhum modelo selecionado</span>
+      <strong id="valorTotal">Estimativa: R$ 0,00</strong>
+    </div>
+    <button class="btn-whats" onclick="acaoBotaoPrincipal()">
+      <span id="textoBotaoPrincipal">Continuar →</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // =====================================================================
+  // ÁREA DE CONFIGURAÇÃO RÁPIDA (EDITE AQUI PARA CADA CLIENTE)
+  // =====================================================================
+  const CONFIG = {
+    whatsapp: "5511999999999", // DDD + Número (somente números)
+    nomeStudio: "Studio Raízes & Tranças",
+    bio: "Tranças Masculinas e Femininas • Box Braids, Nagô, Knotless e Twist",
+    avatar: "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=300&q=80",
+    badges: ["📍 Atendimento Local", "👩🏾‍🦱 Feminino & 👨🏾‍🦱 Masculino", "💳 Pix / Cartão"],
+    modelos: [
+      {
+        id: 1,
+        nome: "Nagô Reta / Desenhada Masculina",
+        genero: "Masculino",
+        tempo: "1h a 1h40",
+        desc: "Trança raiz masculina (reta, zigue-zague ou desenho no topo/cabeça toda).",
+        precoBase: 70,
+        foto: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80"
+      },
+      {
+        id: 2,
+        nome: "Box Braids Masculina (Topo / Curta)",
+        genero: "Masculino",
+        tempo: "2h30 a 3h30",
+        desc: "Tranças soltas masculinas no topo (disfarçado/americano) ou cabeça inteira.",
+        precoBase: 120,
+        foto: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80"
+      },
+      {
+        id: 3,
+        nome: "Twist Masculino / Unissex",
+        genero: "Masculino",
+        tempo: "2h30 a 4h",
+        desc: "Mechas torcidas em duas pontas com visual leve, natural e moderno.",
+        precoBase: 130,
+        foto: "https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=300&q=80"
+      },
+      {
+        id: 4,
+        nome: "Box Braids Tradicional",
+        genero: "Feminino",
+        tempo: "4h a 5h",
+        desc: "Divisões quadradas clássicas com jumbo, acabamento fino e duradouro.",
+        precoBase: 160,
+        foto: "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=300&q=80"
+      },
+      {
+        id: 5,
+        nome: "Knotless Braids (Sem Nó)",
+        genero: "Feminino",
+        tempo: "5h a 6h",
+        desc: "Raiz natural sem nó e sem tensão, super leve e confortável desde o 1º dia.",
+        precoBase: 210,
+        foto: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=300&q=80"
+      },
+      {
+        id: 6,
+        nome: "Nagô Feminina (Tiara / Desenhada)",
+        genero: "Feminino",
+        tempo: "1h30 a 2h30",
+        desc: "Trança raiz estilizada na frente ou cabeça inteira com opção de jumbo.",
+        precoBase: 90,
+        foto: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=300&q=80"
+      },
+      {
+        id: 7,
+        nome: "Fulani Braids",
+        genero: "Feminino",
+        tempo: "4h30 a 5h30",
+        desc: "Nagô desenhada na frente com tranças soltas atrás e detalhes/anéis.",
+        precoBase: 195,
+        foto: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80"
+      },
+      {
+        id: 8,
+        nome: "Goddess / Gypsy Braids",
+        genero: "Feminino",
+        tempo: "5h a 6h",
+        desc: "Tranças combinadas com cachos soltos ao longo do fio e nas pontas.",
+        precoBase: 230,
+        foto: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=300&q=80"
+      },
+      {
+        id: 9,
+        nome: "Crochet Braids",
+        genero: "Feminino",
+        tempo: "2h30 a 3h30",
+        desc: "Aplicação rápida de cachos ou tranças prontas sobre base nagô.",
+        precoBase: 150,
+        foto: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=300&q=80"
+      }
+    ]
+  };
+  // =====================================================================
+
+  let estado = {
+    abaAtual: "catalogo",
+    filtroGenero: "todos",
+    modeloSelecionado: CONFIG.modelos[0],
+    comprimentoLabel: "Curto / Topo / Ombro",
+    extraComprimento: 0,
+    acabamentoLabel: "Padrão / Pontas Lisas",
+    extraAcabamento: 0,
+    materialLabel: "Vou levar / Não precisa",
+    extraMaterial: 0
+  };
+
+  function inicializar() {
+    document.getElementById("studioNome").innerText = CONFIG.nomeStudio;
+    document.getElementById("studioBio").innerText = CONFIG.bio;
+    document.getElementById("studioAvatar").src = CONFIG.avatar;
+
+    const badgesEl = document.getElementById("studioBadges");
+    CONFIG.badges.forEach(b => {
+      badgesEl.innerHTML += `<span class="badge">${b}</span>`;
+    });
+
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function filtrarGenero(genero, botao) {
+    estado.filtroGenero = genero;
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    botao.classList.add("active");
+    renderizarModelos();
+  }
+
+  function renderizarModelos() {
+    const lista = document.getElementById("listaModelos");
+    lista.innerHTML = "";
+
+    const filtrados = estado.filtroGenero === "todos"
+      ? CONFIG.modelos
+      : CONFIG.modelos.filter(m => m.genero === estado.filtroGenero);
+
+    filtrados.forEach(m => {
+      const ativo = estado.modeloSelecionado && estado.modeloSelecionado.id === m.id;
+      lista.innerHTML += `
+        <div class="card ${ativo ? 'selected' : ''}" onclick="escolherModelo(${m.id})">
+          <img src="${m.foto}" alt="${m.nome}" />
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <h3>${m.nome}</h3>
+                <span class="tag-genero">${m.genero}</span>
+              </div>
+              <div class="card-meta">⏱ ${m.tempo}</div>
+              <div class="card-desc">${m.desc}</div>
+            </div>
+            <div class="card-footer">
+              <span class="price">A partir de R$ ${m.precoBase}</span>
+              <button class="btn-select">${ativo ? '✓ Escolhido' : 'Selecionar'}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  function escolherModelo(id) {
+    estado.modeloSelecionado = CONFIG.modelos.find(m => m.id === id);
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function selecionarPill(elemento, tipo) {
+    const grupo = elemento.parentElement;
+    grupo.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+    elemento.classList.add("active");
+
+    const extra = Number(elemento.getAttribute("data-extra"));
+    const textoLimpo = elemento.innerText.split("(")[0].trim();
+
+    if (tipo === "comprimento") {
+      estado.extraComprimento = extra;
+      estado.comprimentoLabel = textoLimpo;
+    } else if (tipo === "acabamento") {
+      estado.extraAcabamento = extra;
+      estado.acabamentoLabel = textoLimpo;
+    } else if (tipo === "material") {
+      estado.extraMaterial = extra;
+      estado.materialLabel = textoLimpo;
+    }
+    atualizarResumo();
+  }
+
+  function calcularTotal() {
+    if (!estado.modeloSelecionado) return 0;
+    return (
+      estado.modeloSelecionado.precoBase +
+      estado.extraComprimento +
+      estado.extraAcabamento +
+      estado.extraMaterial
+    );
+  }
+
+  function atualizarResumo() {
+    const total = calcularTotal();
+    document.getElementById("resumoModelo").innerText = estado.modeloSelecionado
+      ? `${estado.modeloSelecionado.nome} (${estado.modeloSelecionado.genero})`
+      : "Escolha um modelo";
+    document.getElementById("valorTotal").innerText = `Estimativa: R$ ${total.toFixed(2).replace(".", ",")}`;
+  }
+
+  function mudarAba(aba) {
+    estado.abaAtual = aba;
+    document.getElementById("viewCatalogo").classList.toggle("hidden", aba !== "catalogo");
+    document.getElementById("viewTriagem").classList.toggle("hidden", aba !== "triagem");
+
+    document.getElementById("tabCatalogo").classList.toggle("active", aba === "catalogo");
+    document.getElementById("tabTriagem").classList.toggle("active", aba === "triagem");
+
+    document.getElementById("textoBotaoPrincipal").innerText =
+      aba === "catalogo" ? "Continuar →" : "Enviar no WhatsApp";
+  }
+
+  function acaoBotaoPrincipal() {
+    if (estado.abaAtual === "catalogo") {
+      mudarAba("triagem");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    const nome = document.getElementById("clienteNome").value.trim();
+    if (!nome) {
+      alert("Por favor, digite seu nome para continuar.");
+      document.getElementById("clienteNome").focus();
+      return;
+    }
+
+    const horario = document.getElementById("clienteHorario").value;
+    const obs = document.getElementById("clienteObs").value.trim() || "Nenhuma";
+    const total = calcularTotal().toFixed(2).replace(".", ",");
+
+    const mensagem =
+`✨ *NOVO PRÉ-AGENDAMENTO* ✨
+
+👤 *Cliente:* ${nome}
+💇🏾 *Estilo:* ${estado.modeloSelecionado.nome} (${estado.modeloSelecionado.genero})
+📏 *Comprimento/Área:* ${estado.comprimentoLabel}
+🎀 *Acabamento:* ${estado.acabamentoLabel}
+🧶 *Material:* ${estado.materialLabel}
+📅 *Preferência:* ${horario}
+📝 *Obs/Cor:* ${obs}
+
+💰 *Valor estimado:* R$ ${total}
+_(Aguardando confirmação de horário e chave Pix do sinal)_`;
+
+    const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, "_blank");
+  }
+
+  inicializar();
+</script>
+</body>
+</html>
+Dica rápida na hora de apresentar para trancistas:
+Mostre primeiro o filtro Masculinas / Femininas alternando os modelos na hora — isso diferencia o seu sistema de qualquer "link na bio" comum e justifica fácil cobrar entre R$ 150 e R$ 200 para colocar as fotos reais do Instagram dela e o número do WhatsApp dela no ar.
+
+mas, e as imagens?
+
+As imagens que coloquei no código agora são links temporários de bancos gratuitos (Unsplash) só para você testar o layout funcionando na hora.
+
+Na hora de rodar de verdade (tanto para a sua amostra ficar com fotos reais de tranças afro quanto para entregar o catálogo pronto para uma trancista cliente), você tem 3 caminhos 100% gratuitos para resolver as imagens sem pagar hospedagem:
+
+1. O jeito mais rápido e grátis (Hospedar no próprio GitHub junto com o site)
+Como você vai hospedar o index.html no GitHub Pages, as fotos ficam na mesma pasta do site — não expiram nunca e carregam super rápido no celular.
+
+Como fazer:
+
+Crie uma pasta chamada fotos dentro do repositório no GitHub.
+
+Jogue as fotos lá dentro com nomes simples (ex.: nago-masc.jpg, box-braids.jpg, knotless.jpg, logo.jpg).
+
+No código CONFIG, em vez do link grande https://..., você coloca apenas o caminho curto:
+
+JavaScript
+foto: "fotos/nago-masc.jpg"
+Vantagem para vender: Quando fechar com uma trancista, você pede para ela te mandar as 8 ou 10 melhores fotos dos trabalhos reais dela no WhatsApp, baixa no seu celular/PC, joga na pasta fotos e pronto. O catálogo já vai para o ar com o portfólio real dela!
+
+2. Onde pegar fotos reais e bonitas para a SUA AMOSTRA (Demo)
+Para a sua versão de demonstração não ficar com fotos genéricas, você pode baixar 9 fotos reais de cada estilo (nagô masculina, box braids masculina, twist, box braids feminina, knotless, fulani, goddess, crochet) em bancos gratuitos sem direitos autorais:
+
+Pexels (pexels.com) e Unsplash (unsplash.com) — busque por termos em inglês que dão muito mais resultado:
+
+"box braids"
+
+"cornrows men" (nagô masculina)
+
+"knotless braids"
+
+"two strand twist men"
+
+"fulani braids"
+
+"goddess braids"
+
+"crochet braids"
+
+Pinterest (apenas para amostra no seu celular): Se for só para mostrar no seu próprio celular para fechar venda na rua, você também pode baixar fotos de referência e colocar na pasta fotos/ do seu projeto.
+
+3. Dica de ouro para o site carregar voando no 4G
+Foto tirada direto de câmera de celular pesa 3MB a 5MB cada — se colocar 10 fotos pesadas, o catálogo demora para abrir no 4G da cliente.
+
+Antes de subir no GitHub, passe as fotos no site gratuito TinyPNG (tinypng.com) ou Squoosh (squoosh.app) (ou simplesmente mande as fotos para você mesmo no WhatsApp e baixe de volta — o próprio WhatsApp já comprime a foto para ~120KB mantendo boa qualidade!).
+
+Se quiser, posso ajustar o código para ter um fallback automático (se alguma foto falhar ou não carregar, ele mostra um ícone elegante em vez de ficar um quadrado quebrado). Quer que eu adicione essa proteção no código?
+
+vamos add as fotos depois, vamos alocar o idex.html no github
+
+Bora colocar o index.html no ar via GitHub Pages de graça. Como você não vai subir as fotos agora, o catálogo já vai abrir funcionando no celular com a triagem, os filtros e o envio pronto para o WhatsApp (e depois você só sobe as fotos na mesma pasta).
+
+Passo 1: Preparar o arquivo no seu celular ou PC
+Salve o código do catálogo com o nome exato de index.html (sem .txt no final, como index.html.txt — tem que ser index.html).
+
+Dica: se você for testar o envio no WhatsApp antes de fechar com cliente, troque o número em whatsapp: "5511999999999" pelo seu próprio número com DDD.
+
+Passo 2: Criar o repositório no GitHub
+Acesse github.com e faça login na sua conta.
+
+Clique no botão + (no topo direito) e escolha New repository.
+
+Dê um nome curto e sem espaços, por exemplo: catalogo-trancas (ou studio-trancas-demo).
+
+Deixe em Public (obrigatório para o GitHub Pages gratuito).
+
+Clique em Create repository.
+
+Passo 3: Subir o index.html
+Na tela do repositório recém-criado, clique no link uploading an existing file (ou Add file → Upload files).
+
+Arraste ou selecione o seu arquivo index.html.
+
+Role até embaixo e clique em Commit changes (deixe a branch main).
+
+Passo 4: Ativar o GitHub Pages (gerar o link público)
+Dentro do repositório, vá na aba Settings (engrenagem no topo).
+
+No menu lateral esquerdo, clique em Pages (em Code and automation).
+
+Em Branch, mude de None para main, deixe a pasta em / (root) e clique em Save.
+
+Aguarde de 1 a 3 minutos e atualize a página — vai aparecer o aviso com o seu link pronto no formato:
+[https://SEU-USUARIO.github.io/catalogo-trancas/](https://SEU-USUARIO.github.io/catalogo-trancas/)
+
+Como testar e usar logo que ficar no ar
+Abra o link gerado no navegador do celular e teste clicar nos filtros Masculinas / Femininas, mudar o comprimento/material e clicar em Enviar no WhatsApp.
+
+Quando for colocar as fotos depois: basta entrar no repositório → Add file → Upload files, subir as imagens (ex.: fotos/box-braids.jpg) e editar a linha correspondente no CONFIG do index.html clicando no ícone de lápis direto no GitHub.
+
+Você está fazendo esse envio pelo PC (navegador) ou pelo celular? Se der qualquer erro em alguma tela, me diz onde travou que eu te guio.
+
+manda o idex para eu baixar
+
+Your HTML file is ready
+
+Ícone do app HTML
+index
+ HTML 
+Baixe o arquivo index.html acima e suba direto no seu repositório do GitHub para publicar no GitHub Pages. Se precisar alterar algum número, nome ou valor antes de subir, me avisa!
+
+
+
+
+
+O Gemini é uma IA e pode cometer erros.
+
+Analisando
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Tranças | Catálogo & Agendamento</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #18181f;
+      --primary: #d4af37;
+      --primary-text: #0f0f12;
+      --accent: #25d366;
+      --text: #f4f4f6;
+      --muted: #a1a1aa;
+      --border: #2a2a35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      padding-bottom: 105px;
+      line-height: 1.4;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    header {
+      background: linear-gradient(145deg, #1b1b24, #121217);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    header p {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .badge {
+      background: #23232e;
+      border: 1px solid var(--border);
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 99px;
+      color: var(--text);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--card);
+      padding: 6px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: var(--primary-text);
+    }
+
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      overflow-x: auto;
+    }
+
+    .filter-btn {
+      flex: 1;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+
+    .filter-btn.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #221f15;
+    }
+
+    .grid-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+
+    .card.selected {
+      border-color: var(--primary);
+      background: #1f1d18;
+    }
+
+    .card img {
+      width: 90px;
+      height: 112px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #252530;
+    }
+
+    .card-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .card-info h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .tag-genero {
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #262632;
+      color: #d4d4d8;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .card-meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin: 3px 0 5px;
+    }
+
+    .card-desc {
+      font-size: 0.8rem;
+      color: #cfcfd6;
+      margin-bottom: 8px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.92rem;
+    }
+
+    .btn-select {
+      background: #272733;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card.selected .btn-select {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+
+    .form-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #e4e4e7;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--primary);
+    }
+
+    .option-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .pill {
+      background: #111116;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 8px;
+      border-radius: 9px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #232016;
+    }
+
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #15151c;
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      z-index: 50;
+    }
+
+    .bottom-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .total-box span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .total-box strong {
+      font-size: 1.08rem;
+      color: var(--primary);
+    }
+
+    .btn-whats {
+      background: var(--accent);
+      color: #072411;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <img id="studioAvatar" class="avatar" src="" alt="Foto Studio" />
+    <h1 id="studioNome"></h1>
+    <p id="studioBio"></p>
+    <div class="badges" id="studioBadges"></div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="tabCatalogo" onclick="mudarAba('catalogo')">1. Escolher Trança</button>
+    <button class="tab-btn" id="tabTriagem" onclick="mudarAba('triagem')">2. Detalhes & Horário</button>
+  </div>
+
+  <div id="viewCatalogo">
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filtrarGenero('todos', this)">Todos (9)</button>
+      <button class="filter-btn" onclick="filtrarGenero('Feminino', this)">Femininas</button>
+      <button class="filter-btn" onclick="filtrarGenero('Masculino', this)">Masculinas</button>
+    </div>
+
+    <div class="grid-cards" id="listaModelos"></div>
+  </div>
+
+  <div id="viewTriagem" class="hidden">
+    <div class="form-box">
+      <div class="field">
+        <label>Seu Nome *</label>
+        <input type="text" id="clienteNome" placeholder="Ex.: Lucas / Camila" />
+      </div>
+
+      <div class="field">
+        <label>Comprimento / Área</label>
+        <div class="option-pills" id="grupoComprimento">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'comprimento')">Curto / Topo / Ombro (+R$ 0)</div>
+          <div class="pill" data-extra="30" onclick="selecionarPill(this, 'comprimento')">Meio das Costas (+R$ 30)</div>
+          <div class="pill" data-extra="60" onclick="selecionarPill(this, 'comprimento')">Cintura (+R$ 60)</div>
+          <div class="pill" data-extra="90" onclick="selecionarPill(this, 'comprimento')">Quadril / Longo (+R$ 90)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Acabamento / Detalhes</label>
+        <div class="option-pills" id="grupoAcabamento">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Padrão / Pontas Lisas (+R$ 0)</div>
+          <div class="pill" data-extra="25" onclick="selecionarPill(this, 'acabamento')">Pontas Cacheadas (+R$ 25)</div>
+          <div class="pill" data-extra="20" onclick="selecionarPill(this, 'acabamento')">Desenho / Anéis (+R$ 20)</div>
+          <div class="pill" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Cabelo Natural (S/ Jumbo)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Material (Jumbo / Orgânico)</label>
+        <div class="option-pills" id="grupoMaterial">
+          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'material')">Vou levar / Não precisa</div>
+          <div class="pill" data-extra="45" onclick="selecionarPill(this, 'material')">Quero incluso (+R$ 45)</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Preferência de Dia / Turno</label>
+        <select id="clienteHorario">
+          <option value="Quinta ou Sexta - Manhã (08h)">Quinta ou Sexta — Manhã (08h)</option>
+          <option value="Quinta ou Sexta - Tarde (13h30)">Quinta ou Sexta — Tarde (13h30)</option>
+          <option value="Sábado - Manhã (08h)">Sábado — Manhã (08h)</option>
+          <option value="Sábado - Tarde (13h30)">Sábado — Tarde (13h30)</option>
+          <option value="Outro dia da semana (combinar)">Outro dia da semana (combinar)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Cor ou observação (opcional)</label>
+        <textarea id="clienteObs" rows="2" placeholder="Ex.: Cor preta #1, castanho, ou referência que vou mandar no chat..."></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-bar">
+  <div class="bottom-inner">
+    <div class="total-box">
+      <span id="resumoModelo">Nenhum modelo selecionado</span>
+      <strong id="valorTotal">Estimativa: R$ 0,00</strong>
+    </div>
+    <button class="btn-whats" onclick="acaoBotaoPrincipal()">
+      <span id="textoBotaoPrincipal">Continuar →</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  const CONFIG = {
+    whatsapp: "5511999999999",
+    nomeStudio: "Studio Raízes & Tranças",
+    bio: "Tranças Masculinas e Femininas • Box Braids, Nagô, Knotless e Twist",
+    avatar: "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=300&q=80",
+    badges: ["📍 Atendimento Local", "👩🏾‍🦱 Feminino & 👨🏾‍🦱 Masculino", "💳 Pix / Cartão"],
+    modelos: [
+      {
+        id: 1,
+        nome: "Nagô Reta / Desenhada Masculina",
+        genero: "Masculino",
+        tempo: "1h a 1h40",
+        desc: "Trança raiz masculina (reta, zigue-zague ou desenho no topo/cabeça toda).",
+        precoBase: 70,
+        foto: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80"
+      },
+      {
+        id: 2,
+        nome: "Box Braids Masculina (Topo / Curta)",
+        genero: "Masculino",
+        tempo: "2h30 a 3h30",
+        desc: "Tranças soltas masculinas no topo (disfarçado/americano) ou cabeça inteira.",
+        precoBase: 120,
+        foto: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80"
+      },
+      {
+        id: 3,
+        nome: "Twist Masculino / Unissex",
+        genero: "Masculino",
+        tempo: "2h30 a 4h",
+        desc: "Mechas torcidas em duas pontas com visual leve, natural e moderno.",
+        precoBase: 130,
+        foto: "https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=300&q=80"
+      },
+      {
+        id: 4,
+        nome: "Box Braids Tradicional",
+        genero: "Feminino",
+        tempo: "4h a 5h",
+        desc: "Divisões quadradas clássicas com jumbo, acabamento fino e duradouro.",
+        precoBase: 160,
+        foto: "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=300&q=80"
+      },
+      {
+        id: 5,
+        nome: "Knotless Braids (Sem Nó)",
+        genero: "Feminino",
+        tempo: "5h a 6h",
+        desc: "Raiz natural sem nó e sem tensão, super leve e confortável desde o 1º dia.",
+        precoBase: 210,
+        foto: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=300&q=80"
+      },
+      {
+        id: 6,
+        nome: "Nagô Feminina (Tiara / Desenhada)",
+        genero: "Feminino",
+        tempo: "1h30 a 2h30",
+        desc: "Trança raiz estilizada na frente ou cabeça inteira com opção de jumbo.",
+        precoBase: 90,
+        foto: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=300&q=80"
+      },
+      {
+        id: 7,
+        nome: "Fulani Braids",
+        genero: "Feminino",
+        tempo: "4h30 a 5h30",
+        desc: "Nagô desenhada na frente com tranças soltas atrás e detalhes/anéis.",
+        precoBase: 195,
+        foto: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80"
+      },
+      {
+        id: 8,
+        nome: "Goddess / Gypsy Braids",
+        genero: "Feminino",
+        tempo: "5h a 6h",
+        desc: "Tranças combinadas com cachos soltos ao longo do fio e nas pontas.",
+        precoBase: 230,
+        foto: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=300&q=80"
+      },
+      {
+        id: 9,
+        nome: "Crochet Braids",
+        genero: "Feminino",
+        tempo: "2h30 a 3h30",
+        desc: "Aplicação rápida de cachos ou tranças prontas sobre base nagô.",
+        precoBase: 150,
+        foto: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=300&q=80"
+      }
+    ]
+  };
+
+  let estado = {
+    abaAtual: "catalogo",
+    filtroGenero: "todos",
+    modeloSelecionado: CONFIG.modelos[0],
+    comprimentoLabel: "Curto / Topo / Ombro",
+    extraComprimento: 0,
+    acabamentoLabel: "Padrão / Pontas Lisas",
+    extraAcabamento: 0,
+    materialLabel: "Vou levar / Não precisa",
+    extraMaterial: 0
+  };
+
+  function inicializar() {
+    document.getElementById("studioNome").innerText = CONFIG.nomeStudio;
+    document.getElementById("studioBio").innerText = CONFIG.bio;
+    document.getElementById("studioAvatar").src = CONFIG.avatar;
+
+    const badgesEl = document.getElementById("studioBadges");
+    CONFIG.badges.forEach(b => {
+      badgesEl.innerHTML += `<span class="badge">${b}</span>`;
+    });
+
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function filtrarGenero(genero, botao) {
+    estado.filtroGenero = genero;
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    botao.classList.add("active");
+    renderizarModelos();
+  }
+
+  function renderizarModelos() {
+    const lista = document.getElementById("listaModelos");
+    lista.innerHTML = "";
+
+    const filtrados = estado.filtroGenero === "todos"
+      ? CONFIG.modelos
+      : CONFIG.modelos.filter(m => m.genero === estado.filtroGenero);
+
+    filtrados.forEach(m => {
+      const ativo = estado.modeloSelecionado && estado.modeloSelecionado.id === m.id;
+      lista.innerHTML += `
+        <div class="card ${ativo ? 'selected' : ''}" onclick="escolherModelo(${m.id})">
+          <img src="${m.foto}" alt="${m.nome}" />
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <h3>${m.nome}</h3>
+                <span class="tag-genero">${m.genero}</span>
+              </div>
+              <div class="card-meta">⏱ ${m.tempo}</div>
+              <div class="card-desc">${m.desc}</div>
+            </div>
+            <div class="card-footer">
+              <span class="price">A partir de R$ ${m.precoBase}</span>
+              <button class="btn-select">${ativo ? '✓ Escolhido' : 'Selecionar'}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  function escolherModelo(id) {
+    estado.modeloSelecionado = CONFIG.modelos.find(m => m.id === id);
+    renderizarModelos();
+    atualizarResumo();
+  }
+
+  function selecionarPill(elemento, tipo) {
+    const grupo = elemento.parentElement;
+    grupo.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+    elemento.classList.add("active");
+
+    const extra = Number(elemento.getAttribute("data-extra"));
+    const textoLimpo = elemento.innerText.split("(")[0].trim();
+
+    if (tipo === "comprimento") {
+      estado.extraComprimento = extra;
+      estado.comprimentoLabel = textoLimpo;
+    } else if (tipo === "acabamento") {
+      estado.extraAcabamento = extra;
+      estado.acabamentoLabel = textoLimpo;
+    } else if (tipo === "material") {
+      estado.extraMaterial = extra;
+      estado.materialLabel = textoLimpo;
+    }
+    atualizarResumo();
+  }
+
+  function calcularTotal() {
+    if (!estado.modeloSelecionado) return 0;
+    return (
+      estado.modeloSelecionado.precoBase +
+      estado.extraComprimento +
+      estado.extraAcabamento +
+      estado.extraMaterial
+    );
+  }
+
+  function atualizarResumo() {
+    const total = calcularTotal();
+    document.getElementById("resumoModelo").innerText = estado.modeloSelecionado
+      ? `${estado.modeloSelecionado.nome} (${estado.modeloSelecionado.genero})`
+      : "Escolha um modelo";
+    document.getElementById("valorTotal").innerText = `Estimativa: R$ ${total.toFixed(2).replace(".", ",")}`;
+  }
+
+  function mudarAba(aba) {
+    estado.abaAtual = aba;
+    document.getElementById("viewCatalogo").classList.toggle("hidden", aba !== "catalogo");
+    document.getElementById("viewTriagem").classList.toggle("hidden", aba !== "triagem");
+
+    document.getElementById("tabCatalogo").classList.toggle("active", aba === "catalogo");
+    document.getElementById("tabTriagem").classList.toggle("active", aba === "triagem");
+
+    document.getElementById("textoBotaoPrincipal").innerText =
+      aba === "catalogo" ? "Continuar →" : "Enviar no WhatsApp";
+  }
+
+  function acaoBotaoPrincipal() {
+    if (estado.abaAtual === "catalogo") {
+      mudarAba("triagem");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    const nome = document.getElementById("clienteNome").value.trim();
+    if (!nome) {
+      alert("Por favor, digite seu nome para continuar.");
+      document.getElementById("clienteNome").focus();
+      return;
+    }
+
+    const horario = document.getElementById("clienteHorario").value;
+    const obs = document.getElementById("clienteObs").value.trim() || "Nenhuma";
+    const total = calcularTotal().toFixed(2).replace(".", ",");
+
+    const mensagem =
+`✨ *NOVO PRÉ-AGENDAMENTO* ✨
+
+👤 *Cliente:* ${nome}
+💇🏾 *Estilo:* ${estado.modeloSelecionado.nome} (${estado.modeloSelecionado.genero})
+📏 *Comprimento/Área:* ${estado.comprimentoLabel}
+🎀 *Acabamento:* ${estado.acabamentoLabel}
+🧶 *Material:* ${estado.materialLabel}
+📅 *Preferência:* ${horario}
+📝 *Obs/Cor:* ${obs}
+
+💰 *Valor estimado:* R$ ${total}
+_(Aguardando confirmação de horário e chave Pix do sinal)_`;
+
+    const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, "_blank");
+  }
+
+  inicializar();
+</script>
+</body>
+</html>
+index.html
+Exibindo index.html.
