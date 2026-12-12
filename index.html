@@ -1684,29 +1684,52 @@ index
  HTML 
 Baixe o arquivo index.html acima e suba direto no seu repositório do GitHub para publicar no GitHub Pages. Se precisar alterar algum número, nome ou valor antes de subir, me avisa!
 
+abri no pc e esta horrivel
+
+Pelo print, aconteceram duas coisas ao mesmo tempo:   
+image_b52b82.jpg
+
+O visual anterior estava travado em 540px (largura de celular), então no monitor grande ele ficava espremido numa faixa estreita no meio da tela.   
+image_b52b82.jpg
+
+Atenção no arquivo que você subiu: apareceram blocos de texto gigante em cima e embaixo da página — provavelmente na hora de copiar/baixar acabou vindo texto do chat junto com o HTML (ou você abriu a visualização de código/página colada). Quando baixar este novo arquivo, suba apenas o arquivo index.html puro sem colar texto extra dentro dele.
+
+Já refiz o layout inteiro para ficar responsivo profissional tanto no PC quanto no celular:
+
+No PC (tela larga): O site abre em 2 colunas lado a lado — os cards das tranças ficam em grade (2 por linha) na esquerda e o painel de Detalhes, Horário e Resumo com botão do WhatsApp fica fixo na direita, ocupando a tela toda com visual limpo.
+
+No Celular: Mantém a navegação em abas e a barra fixa embaixo para usar com o polegar.
+
+Ícone do app HTML
+index
+ HTML 
+Baixe esse index.html atualizado, substitua no GitHub e atualize a página (Ctrl + F5 no PC) para ver a diferença.
+
 
 
 
 
 O Gemini é uma IA e pode cometer erros.
 
-Analisando
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio Tranças | Catálogo & Agendamento</title>
+  <title>Studio Raízes & Tranças | Catálogo & Agendamento</title>
   <style>
     :root {
-      --bg: #0f0f12;
-      --card: #18181f;
+      --bg: #0b0b0f;
+      --surface: #14141b;
+      --surface-hover: #1b1b24;
       --primary: #d4af37;
-      --primary-text: #0f0f12;
+      --primary-hover: #e5c148;
+      --primary-text: #0b0b0f;
       --accent: #25d366;
+      --accent-hover: #1ebe5d;
       --text: #f4f4f6;
-      --muted: #a1a1aa;
-      --border: #2a2a35;
+      --muted: #9ca3af;
+      --border: #262633;
     }
 
     * {
@@ -1719,42 +1742,68 @@ Analisando
     body {
       background-color: var(--bg);
       color: var(--text);
-      padding-bottom: 105px;
-      line-height: 1.4;
+      padding-bottom: 110px;
+      line-height: 1.45;
     }
 
     .container {
-      max-width: 540px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 16px;
+      padding: 20px;
     }
 
+    /* Cabeçalho */
     header {
-      background: linear-gradient(145deg, #1b1b24, #121217);
+      background: linear-gradient(135deg, #181822 0%, #101016 100%);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
+      border-radius: 20px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       text-align: center;
-      margin-bottom: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+      header {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+        padding: 28px 36px;
+        gap: 24px;
+      }
+      .header-left {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
     }
 
     .avatar {
-      width: 76px;
-      height: 76px;
+      width: 84px;
+      height: 84px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid var(--primary);
-      margin-bottom: 10px;
+      flex-shrink: 0;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .avatar {
+        margin-bottom: 0;
+      }
     }
 
     header h1 {
-      font-size: 1.32rem;
-      font-weight: 700;
+      font-size: 1.6rem;
+      font-weight: 800;
       color: var(--primary);
     }
 
     header p {
-      font-size: 0.86rem;
+      font-size: 0.95rem;
       color: var(--muted);
       margin-top: 4px;
     }
@@ -1762,41 +1811,48 @@ Analisando
     .badges {
       display: flex;
       justify-content: center;
-      gap: 6px;
+      gap: 8px;
       flex-wrap: wrap;
-      margin-top: 12px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .badges {
+        margin-top: 0;
+        justify-content: flex-end;
+      }
     }
 
     .badge {
-      background: #23232e;
+      background: #1f1f2b;
       border: 1px solid var(--border);
-      font-size: 0.74rem;
-      padding: 4px 10px;
+      font-size: 0.8rem;
+      padding: 6px 12px;
       border-radius: 99px;
       color: var(--text);
     }
 
-    .tabs {
+    /* Layout Desktop: 2 colunas lado a lado | Mobile: Abas */
+    .mobile-tabs {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      background: var(--card);
+      background: var(--surface);
       padding: 6px;
       border-radius: 12px;
       border: 1px solid var(--border);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .tab-btn {
       background: transparent;
       border: none;
       color: var(--muted);
-      padding: 10px;
+      padding: 11px;
       border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.88rem;
+      font-weight: 700;
+      font-size: 0.9rem;
       cursor: pointer;
-      transition: 0.2s;
     }
 
     .tab-btn.active {
@@ -1804,25 +1860,52 @@ Analisando
       color: var(--primary-text);
     }
 
+    .main-layout {
+      display: block;
+    }
+
+    @media (min-width: 900px) {
+      .mobile-tabs {
+        display: none;
+      }
+      .main-layout {
+        display: grid;
+        grid-template-columns: 1.55fr 1fr;
+        gap: 24px;
+        align-items: start;
+      }
+      #viewCatalogo,
+      #viewTriagem {
+        display: block !important;
+      }
+      #viewTriagem {
+        position: sticky;
+        top: 20px;
+      }
+    }
+
+    /* Barra de Filtro */
     .filter-bar {
       display: flex;
-      gap: 8px;
-      margin-bottom: 14px;
-      overflow-x: auto;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
     .filter-btn {
-      flex: 1;
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 8px 10px;
+      padding: 9px 16px;
       border-radius: 99px;
-      font-size: 0.8rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      white-space: nowrap;
       transition: 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: #444458;
+      color: var(--text);
     }
 
     .filter-btn.active {
@@ -1831,98 +1914,114 @@ Analisando
       background: #221f15;
     }
 
+    /* Grid de Modelos */
     .grid-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       display: flex;
-      gap: 12px;
-      padding: 12px;
+      flex-direction: column;
+      overflow: hidden;
       transition: 0.2s;
       cursor: pointer;
     }
 
+    .card:hover {
+      background: var(--surface-hover);
+      transform: translateY(-2px);
+    }
+
     .card.selected {
-      border-color: var(--primary);
-      background: #1f1d18;
+      border: 2px solid var(--primary);
+      background: #1d1b15;
+    }
+
+    .card-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 165px;
+      background: #20202b;
     }
 
     .card img {
-      width: 90px;
-      height: 112px;
-      border-radius: 10px;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
-      flex-shrink: 0;
-      background: #252530;
     }
 
-    .card-info {
+    .tag-genero {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 99px;
+      background: rgba(11, 11, 15, 0.85);
+      color: #f4f4f6;
+      border: 1px solid var(--border);
+    }
+
+    .card-body {
+      padding: 14px;
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
 
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 6px;
-    }
-
-    .card-info h3 {
-      font-size: 0.96rem;
+    .card-body h3 {
+      font-size: 1.02rem;
       font-weight: 700;
-    }
-
-    .tag-genero {
-      font-size: 0.68rem;
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: #262632;
-      color: #d4d4d8;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
+      margin-bottom: 4px;
     }
 
     .card-meta {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--muted);
-      margin: 3px 0 5px;
+      margin-bottom: 8px;
     }
 
     .card-desc {
-      font-size: 0.8rem;
-      color: #cfcfd6;
-      margin-bottom: 8px;
+      font-size: 0.84rem;
+      color: #d1d5db;
+      margin-bottom: 14px;
     }
 
     .card-footer {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
     }
 
     .price {
-      font-weight: 700;
+      font-weight: 800;
       color: var(--primary);
-      font-size: 0.92rem;
+      font-size: 0.98rem;
     }
 
     .btn-select {
-      background: #272733;
+      background: #252532;
       color: var(--text);
       border: 1px solid var(--border);
-      padding: 5px 11px;
+      padding: 7px 14px;
       border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 600;
+      font-size: 0.82rem;
+      font-weight: 700;
       cursor: pointer;
     }
 
@@ -1932,34 +2031,43 @@ Analisando
       border-color: var(--primary);
     }
 
+    /* Painel de Triagem (Coluna Direita no PC) */
     .form-box {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
+      border-radius: 16px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
+    }
+
+    .form-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
     }
 
     .field label {
       display: block;
-      font-size: 0.83rem;
+      font-size: 0.85rem;
       font-weight: 600;
       margin-bottom: 6px;
-      color: #e4e4e7;
+      color: #e5e7eb;
     }
 
     .field input,
     .field select,
     .field textarea {
       width: 100%;
-      background: #111116;
+      background: #0e0e14;
       border: 1px solid var(--border);
       color: var(--text);
       padding: 11px 12px;
       border-radius: 10px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       outline: none;
     }
 
@@ -1976,15 +2084,20 @@ Analisando
     }
 
     .pill {
-      background: #111116;
+      background: #0e0e14;
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 9px 8px;
-      border-radius: 9px;
+      padding: 10px 8px;
+      border-radius: 10px;
       text-align: center;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .pill:hover {
+      border-color: #444458;
     }
 
     .pill.active {
@@ -1993,12 +2106,59 @@ Analisando
       background: #232016;
     }
 
+    .desktop-summary {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .desktop-summary {
+        display: block;
+        background: #0e0e14;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px;
+      }
+      .desktop-summary-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+      .desktop-summary-row span {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .desktop-summary-row strong {
+        font-size: 1.25rem;
+        color: var(--primary);
+      }
+      .btn-whats-desktop {
+        width: 100%;
+        background: var(--accent);
+        color: #052210;
+        border: none;
+        padding: 14px;
+        border-radius: 10px;
+        font-weight: 800;
+        font-size: 0.98rem;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      .btn-whats-desktop:hover {
+        background: var(--accent-hover);
+      }
+      .bottom-bar {
+        display: none;
+      }
+    }
+
+    /* Barra Fixa Inferior Mobile */
     .bottom-bar {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
-      background: #15151c;
+      background: #14141b;
       border-top: 1px solid var(--border);
       padding: 12px 16px;
       z-index: 50;
@@ -2015,28 +2175,28 @@ Analisando
 
     .total-box span {
       display: block;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       color: var(--muted);
     }
 
     .total-box strong {
-      font-size: 1.08rem;
+      font-size: 1.1rem;
       color: var(--primary);
     }
 
     .btn-whats {
       background: var(--accent);
-      color: #072411;
+      color: #052210;
       border: none;
-      padding: 12px 16px;
+      padding: 12px 18px;
       border-radius: 10px;
       font-weight: 800;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       cursor: pointer;
       white-space: nowrap;
     }
 
-    .hidden {
+    .hidden-mobile {
       display: none;
     }
   </style>
@@ -2045,76 +2205,94 @@ Analisando
 
 <div class="container">
   <header>
-    <img id="studioAvatar" class="avatar" src="" alt="Foto Studio" />
-    <h1 id="studioNome"></h1>
-    <p id="studioBio"></p>
+    <div class="header-left">
+      <img id="studioAvatar" class="avatar" src="" alt="Foto Studio" />
+      <div>
+        <h1 id="studioNome"></h1>
+        <p id="studioBio"></p>
+      </div>
+    </div>
     <div class="badges" id="studioBadges"></div>
   </header>
 
-  <div class="tabs">
+  <div class="mobile-tabs">
     <button class="tab-btn active" id="tabCatalogo" onclick="mudarAba('catalogo')">1. Escolher Trança</button>
     <button class="tab-btn" id="tabTriagem" onclick="mudarAba('triagem')">2. Detalhes & Horário</button>
   </div>
 
-  <div id="viewCatalogo">
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filtrarGenero('todos', this)">Todos (9)</button>
-      <button class="filter-btn" onclick="filtrarGenero('Feminino', this)">Femininas</button>
-      <button class="filter-btn" onclick="filtrarGenero('Masculino', this)">Masculinas</button>
+  <div class="main-layout">
+    <!-- COLUNA ESQUERDA: CATÁLOGO -->
+    <div id="viewCatalogo">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filtrarGenero('todos', this)">Todos (9)</button>
+        <button class="filter-btn" onclick="filtrarGenero('Feminino', this)">Femininas</button>
+        <button class="filter-btn" onclick="filtrarGenero('Masculino', this)">Masculinas</button>
+      </div>
+
+      <div class="grid-cards" id="listaModelos"></div>
     </div>
 
-    <div class="grid-cards" id="listaModelos"></div>
-  </div>
+    <!-- COLUNA DIREITA: TRIAGEM & RESUMO -->
+    <div id="viewTriagem" class="hidden-mobile">
+      <div class="form-box">
+        <div class="form-title">Personalize seu Agendamento</div>
 
-  <div id="viewTriagem" class="hidden">
-    <div class="form-box">
-      <div class="field">
-        <label>Seu Nome *</label>
-        <input type="text" id="clienteNome" placeholder="Ex.: Lucas / Camila" />
-      </div>
-
-      <div class="field">
-        <label>Comprimento / Área</label>
-        <div class="option-pills" id="grupoComprimento">
-          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'comprimento')">Curto / Topo / Ombro (+R$ 0)</div>
-          <div class="pill" data-extra="30" onclick="selecionarPill(this, 'comprimento')">Meio das Costas (+R$ 30)</div>
-          <div class="pill" data-extra="60" onclick="selecionarPill(this, 'comprimento')">Cintura (+R$ 60)</div>
-          <div class="pill" data-extra="90" onclick="selecionarPill(this, 'comprimento')">Quadril / Longo (+R$ 90)</div>
+        <div class="field">
+          <label>Seu Nome *</label>
+          <input type="text" id="clienteNome" placeholder="Ex.: Lucas / Camila" />
         </div>
-      </div>
 
-      <div class="field">
-        <label>Acabamento / Detalhes</label>
-        <div class="option-pills" id="grupoAcabamento">
-          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Padrão / Pontas Lisas (+R$ 0)</div>
-          <div class="pill" data-extra="25" onclick="selecionarPill(this, 'acabamento')">Pontas Cacheadas (+R$ 25)</div>
-          <div class="pill" data-extra="20" onclick="selecionarPill(this, 'acabamento')">Desenho / Anéis (+R$ 20)</div>
-          <div class="pill" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Cabelo Natural (S/ Jumbo)</div>
+        <div class="field">
+          <label>Comprimento / Área</label>
+          <div class="option-pills" id="grupoComprimento">
+            <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'comprimento')">Curto / Topo / Ombro (+R$ 0)</div>
+            <div class="pill" data-extra="30" onclick="selecionarPill(this, 'comprimento')">Meio das Costas (+R$ 30)</div>
+            <div class="pill" data-extra="60" onclick="selecionarPill(this, 'comprimento')">Cintura (+R$ 60)</div>
+            <div class="pill" data-extra="90" onclick="selecionarPill(this, 'comprimento')">Quadril / Longo (+R$ 90)</div>
+          </div>
         </div>
-      </div>
 
-      <div class="field">
-        <label>Material (Jumbo / Orgânico)</label>
-        <div class="option-pills" id="grupoMaterial">
-          <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'material')">Vou levar / Não precisa</div>
-          <div class="pill" data-extra="45" onclick="selecionarPill(this, 'material')">Quero incluso (+R$ 45)</div>
+        <div class="field">
+          <label>Acabamento / Detalhes</label>
+          <div class="option-pills" id="grupoAcabamento">
+            <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Padrão / Pontas Lisas (+R$ 0)</div>
+            <div class="pill" data-extra="25" onclick="selecionarPill(this, 'acabamento')">Pontas Cacheadas (+R$ 25)</div>
+            <div class="pill" data-extra="20" onclick="selecionarPill(this, 'acabamento')">Desenho / Anéis (+R$ 20)</div>
+            <div class="pill" data-extra="0" onclick="selecionarPill(this, 'acabamento')">Cabelo Natural (S/ Jumbo)</div>
+          </div>
         </div>
-      </div>
 
-      <div class="field">
-        <label>Preferência de Dia / Turno</label>
-        <select id="clienteHorario">
-          <option value="Quinta ou Sexta - Manhã (08h)">Quinta ou Sexta — Manhã (08h)</option>
-          <option value="Quinta ou Sexta - Tarde (13h30)">Quinta ou Sexta — Tarde (13h30)</option>
-          <option value="Sábado - Manhã (08h)">Sábado — Manhã (08h)</option>
-          <option value="Sábado - Tarde (13h30)">Sábado — Tarde (13h30)</option>
-          <option value="Outro dia da semana (combinar)">Outro dia da semana (combinar)</option>
-        </select>
-      </div>
+        <div class="field">
+          <label>Material (Jumbo / Orgânico)</label>
+          <div class="option-pills" id="grupoMaterial">
+            <div class="pill active" data-extra="0" onclick="selecionarPill(this, 'material')">Vou levar / Não precisa</div>
+            <div class="pill" data-extra="45" onclick="selecionarPill(this, 'material')">Quero incluso (+R$ 45)</div>
+          </div>
+        </div>
 
-      <div class="field">
-        <label>Cor ou observação (opcional)</label>
-        <textarea id="clienteObs" rows="2" placeholder="Ex.: Cor preta #1, castanho, ou referência que vou mandar no chat..."></textarea>
+        <div class="field">
+          <label>Preferência de Dia / Turno</label>
+          <select id="clienteHorario">
+            <option value="Quinta ou Sexta - Manhã (08h)">Quinta ou Sexta — Manhã (08h)</option>
+            <option value="Quinta ou Sexta - Tarde (13h30)">Quinta ou Sexta — Tarde (13h30)</option>
+            <option value="Sábado - Manhã (08h)">Sábado — Manhã (08h)</option>
+            <option value="Sábado - Tarde (13h30)">Sábado — Tarde (13h30)</option>
+            <option value="Outro dia da semana (combinar)">Outro dia da semana (combinar)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Cor ou observação (opcional)</label>
+          <textarea id="clienteObs" rows="2" placeholder="Ex.: Cor preta #1, castanho, ou referência que vou mandar no chat..."></textarea>
+        </div>
+
+        <div class="desktop-summary">
+          <div class="desktop-summary-row">
+            <span id="resumoModeloDesktop">Nagô Reta / Desenhada</span>
+            <strong id="valorTotalDesktop">R$ 70,00</strong>
+          </div>
+          <button class="btn-whats-desktop" onclick="enviarWhatsApp()">Finalizar e Enviar no WhatsApp</button>
+        </div>
       </div>
     </div>
   </div>
@@ -2126,7 +2304,7 @@ Analisando
       <span id="resumoModelo">Nenhum modelo selecionado</span>
       <strong id="valorTotal">Estimativa: R$ 0,00</strong>
     </div>
-    <button class="btn-whats" onclick="acaoBotaoPrincipal()">
+    <button class="btn-whats" onclick="acaoBotaoMobile()">
       <span id="textoBotaoPrincipal">Continuar →</span>
     </button>
   </div>
@@ -2147,7 +2325,7 @@ Analisando
         tempo: "1h a 1h40",
         desc: "Trança raiz masculina (reta, zigue-zague ou desenho no topo/cabeça toda).",
         precoBase: 70,
-        foto: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
       },
       {
         id: 2,
@@ -2156,7 +2334,7 @@ Analisando
         tempo: "2h30 a 3h30",
         desc: "Tranças soltas masculinas no topo (disfarçado/americano) ou cabeça inteira.",
         precoBase: 120,
-        foto: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80"
       },
       {
         id: 3,
@@ -2165,7 +2343,7 @@ Analisando
         tempo: "2h30 a 4h",
         desc: "Mechas torcidas em duas pontas com visual leve, natural e moderno.",
         precoBase: 130,
-        foto: "https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=400&q=80"
       },
       {
         id: 4,
@@ -2174,7 +2352,7 @@ Analisando
         tempo: "4h a 5h",
         desc: "Divisões quadradas clássicas com jumbo, acabamento fino e duradouro.",
         precoBase: 160,
-        foto: "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=400&q=80"
       },
       {
         id: 5,
@@ -2183,7 +2361,7 @@ Analisando
         tempo: "5h a 6h",
         desc: "Raiz natural sem nó e sem tensão, super leve e confortável desde o 1º dia.",
         precoBase: 210,
-        foto: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&q=80"
       },
       {
         id: 6,
@@ -2192,7 +2370,7 @@ Analisando
         tempo: "1h30 a 2h30",
         desc: "Trança raiz estilizada na frente ou cabeça inteira com opção de jumbo.",
         precoBase: 90,
-        foto: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=400&q=80"
       },
       {
         id: 7,
@@ -2201,7 +2379,7 @@ Analisando
         tempo: "4h30 a 5h30",
         desc: "Nagô desenhada na frente com tranças soltas atrás e detalhes/anéis.",
         precoBase: 195,
-        foto: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80"
       },
       {
         id: 8,
@@ -2210,7 +2388,7 @@ Analisando
         tempo: "5h a 6h",
         desc: "Tranças combinadas com cachos soltos ao longo do fio e nas pontas.",
         precoBase: 230,
-        foto: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&q=80"
       },
       {
         id: 9,
@@ -2219,7 +2397,7 @@ Analisando
         tempo: "2h30 a 3h30",
         desc: "Aplicação rápida de cachos ou tranças prontas sobre base nagô.",
         precoBase: 150,
-        foto: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=300&q=80"
+        foto: "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=400&q=80"
       }
     ]
   };
@@ -2269,18 +2447,18 @@ Analisando
       const ativo = estado.modeloSelecionado && estado.modeloSelecionado.id === m.id;
       lista.innerHTML += `
         <div class="card ${ativo ? 'selected' : ''}" onclick="escolherModelo(${m.id})">
-          <img src="${m.foto}" alt="${m.nome}" />
-          <div class="card-info">
+          <div class="card-img-wrap">
+            <img src="${m.foto}" alt="${m.nome}" />
+            <span class="tag-genero">${m.genero}</span>
+          </div>
+          <div class="card-body">
             <div>
-              <div class="card-top">
-                <h3>${m.nome}</h3>
-                <span class="tag-genero">${m.genero}</span>
-              </div>
+              <h3>${m.nome}</h3>
               <div class="card-meta">⏱ ${m.tempo}</div>
               <div class="card-desc">${m.desc}</div>
             </div>
             <div class="card-footer">
-              <span class="price">A partir de R$ ${m.precoBase}</span>
+              <span class="price">R$ ${m.precoBase}</span>
               <button class="btn-select">${ativo ? '✓ Escolhido' : 'Selecionar'}</button>
             </div>
           </div>
@@ -2328,16 +2506,22 @@ Analisando
 
   function atualizarResumo() {
     const total = calcularTotal();
-    document.getElementById("resumoModelo").innerText = estado.modeloSelecionado
+    const textoModelo = estado.modeloSelecionado
       ? `${estado.modeloSelecionado.nome} (${estado.modeloSelecionado.genero})`
       : "Escolha um modelo";
-    document.getElementById("valorTotal").innerText = `Estimativa: R$ ${total.toFixed(2).replace(".", ",")}`;
+    const valorFormatado = `R$ ${total.toFixed(2).replace(".", ",")}`;
+
+    document.getElementById("resumoModelo").innerText = textoModelo;
+    document.getElementById("valorTotal").innerText = `Estimativa: ${valorFormatado}`;
+
+    document.getElementById("resumoModeloDesktop").innerText = textoModelo;
+    document.getElementById("valorTotalDesktop").innerText = valorFormatado;
   }
 
   function mudarAba(aba) {
     estado.abaAtual = aba;
-    document.getElementById("viewCatalogo").classList.toggle("hidden", aba !== "catalogo");
-    document.getElementById("viewTriagem").classList.toggle("hidden", aba !== "triagem");
+    document.getElementById("viewCatalogo").classList.toggle("hidden-mobile", aba !== "catalogo");
+    document.getElementById("viewTriagem").classList.toggle("hidden-mobile", aba !== "triagem");
 
     document.getElementById("tabCatalogo").classList.toggle("active", aba === "catalogo");
     document.getElementById("tabTriagem").classList.toggle("active", aba === "triagem");
@@ -2346,13 +2530,16 @@ Analisando
       aba === "catalogo" ? "Continuar →" : "Enviar no WhatsApp";
   }
 
-  function acaoBotaoPrincipal() {
+  function acaoBotaoMobile() {
     if (estado.abaAtual === "catalogo") {
       mudarAba("triagem");
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
+    enviarWhatsApp();
+  }
 
+  function enviarWhatsApp() {
     const nome = document.getElementById("clienteNome").value.trim();
     if (!nome) {
       alert("Por favor, digite seu nome para continuar.");
